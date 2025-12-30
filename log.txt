@@ -1,0 +1,132 @@
+Tue May 21 22:28:41 2024
+Unknown platform.
+Ren'Py 7.5.0.22062402
+ 
+
+Bootstrap to the start of init.init took 0.00s
+Bootstrap to the start of init.init took 0.00s
+Manufacturer HUAWEI model VOG-L29
+Screen diagonal is 4.94058843282 inches.
+Early init took 0.06s
+Early init took 0.06s
+Android search paths: /storage/emulated/0/Android/data/com.corruption/files/../../../../0011/com.corruption/game /data/data/com.corruption/files/game
+Loader init took 0.05s
+Loader init took 0.05s
+Loading error handling took 0.13s
+Loading error handling took 0.13s
+Loading script took 1.98s
+Loading script took 1.98s
+Saving to /storage/emulated/0/Android/data/com.corruption/files/../../../../0011/com.corruption
+Loading save slot metadata. took 0.01s
+Loading save slot metadata. took 0.01s
+Loading persistent took 0.00s
+Loading persistent took 0.00s
+Faled to initialize steam: OSError('dlopen failed: library "/data/user/0/com.corruption/files/libsteam_api.so" not found',)
+Set script version to: (7, 0, 0)
+Running init code took 0.24s
+Running init code took 0.24s
+Loading analysis data took 0.12s
+Loading analysis data took 0.12s
+Analyze and compile ATL took 0.08s
+Analyze and compile ATL took 0.08s
+Index archives took 0.00s
+Index archives took 0.00s
+Dump and make backups. took 0.00s
+Dump and make backups. took 0.00s
+Cleaning cache took 0.00s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Making clean stores took 0.00s
+Initial gc. took 0.27s
+Initial gc. took 0.27s
+DPI scale factor: 1.000000
+Creating interface object took 0.00s
+Creating interface object took 0.00s
+Cleaning stores took 0.00s
+Cleaning stores took 0.00s
+Init translation took 0.28s
+Init translation took 0.28s
+Build styles took 0.01s
+Build styles took 0.01s
+Load screen analysis took 0.12s
+Load screen analysis took 0.12s
+Analyze screens took 0.00s
+Analyze screens took 0.00s
+Save screen analysis took 0.00s
+Save screen analysis took 0.00s
+Prepare screens took 0.37s
+Prepare screens took 0.37s
+Save pyanalysis. took 0.00s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.00s
+Save bytecode. took 0.00s
+Running _start took 0.00s
+Running _start took 0.00s
+Interface start took 0.39s
+Interface start took 0.39s
+
+Initializing gles renderer:
+primary display bounds: (0, 0, 2148, 1005)
+swap interval: 1 frames
+Fullscreen mode.
+Vendor: 'ARM'
+Renderer: 'Mali-G76'
+Version: 'OpenGL ES 3.2 v1.r18p0-01rel0.eb0c31071d41ebd807505c2a08a74d99'
+Display Info: None
+Number of texture units: 16
+Using shader environment.
+Using FBO RTT.
+Root FBO is: 0
+FBO Maximum Texture Size: 2048
+Using gles renderer.
+Texture testing:
+- Hardware max texture size: 8192
+- 64px textures work.
+- 128px textures work.
+- 256px textures work.
+- 512px textures work.
+- 1024px textures work.
+- 2048px textures work.
+Screen sizes: virtual=(1920, 1080) physical=(2265, 1080) drawable=(2265, 1080)
+Root FBO is: 0
+FBO Maximum Texture Size: 2048
+Total time until interface ready: 4.34163713455s
+Hid presplash.
+Cleaning stores took 0.00s
+Cleaning stores took 0.00s
+Init translation took 0.01s
+Init translation took 0.01s
+Build styles took 0.01s
+Build styles took 0.01s
+Load screen analysis took 0.15s
+Load screen analysis took 0.15s
+Analyze screens took 0.00s
+Analyze screens took 0.00s
+Prepare screens took 0.00s
+Prepare screens took 0.00s
+Running _start took 0.00s
+Running _start took 0.00s
+Entered background.
+Entering foreground.
+Screen sizes: virtual=(1920, 1080) physical=(2265, 1080) drawable=(2265, 1080)
+Root FBO is: 0
+FBO Maximum Texture Size: 2048
+Cleaning stores took 0.00s
+Cleaning stores took 0.00s
+Init translation took 0.01s
+Init translation took 0.01s
+Build styles took 0.01s
+Build styles took 0.01s
+Load screen analysis took 0.12s
+Load screen analysis took 0.12s
+Analyze screens took 0.00s
+Analyze screens took 0.00s
+Prepare screens took 0.00s
+Prepare screens took 0.00s
+Running _start took 0.00s
+Running _start took 0.00s
+Entered background.
+Entering foreground.
+Screen sizes: virtual=(1920, 1080) physical=(2265, 1080) drawable=(2265, 1080)
+Root FBO is: 0
+FBO Maximum Texture Size: 2048
